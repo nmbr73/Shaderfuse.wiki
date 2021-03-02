@@ -9,6 +9,8 @@ Function    | Remark
 [[sign()]]  | Implementation needed for Cuda
 [[sin()]]   | Replace with DCTL's `_sinf()`
 
+See also [WebGL to DCTL](https://github.com/nmbr73/Shadertoys/wiki/WebGL-to-DCTL#build-in-math-functions) for a differently formatted overview on how to convert which of these functions.
+
 Functions that do not come with `math.h` and must be implemented separately:
 
 Function      | Description
