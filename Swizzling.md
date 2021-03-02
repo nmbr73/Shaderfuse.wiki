@@ -15,7 +15,7 @@ We can eliminate this by defines as follows:
 #define swixy(V) to_float2((V).x,(V).y)
 ```
 
-A typical scenario is the `iResolution.xy` which would then translate to `swixy(iResolution)`.
+A typical scenario is the `iResolution.xy` that you often see in shader code and which would then translate to `swixy(iResolution)`.
 
 As [[Metal]] has full support for swizzling we don't need this workaround here, which would make it:
 ```C
@@ -77,5 +77,5 @@ that would compile neither on OpenCL nor on Cude, a
 ```C
 lswiyz(dir,prod_float2_mat2(swiyz(dir),to_mat2(_cosf(an),_sinf(an),-_sinf(an),_cosf(an))));
 ```
-that should run on all platforms.
+which should run on all platforms.
 
