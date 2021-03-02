@@ -13,5 +13,5 @@ Functions that do not come with `math.h` and must be implemented separately:
 
 Function      | Description
 --------------|-------------------------------------------
-[[radians()]] | Replace with `_radiansf(float)` workaround
+[[radians()]] | Implement as `radians(float)`
 
