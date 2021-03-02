@@ -1,1 +1,1 @@
-_This wiki is about DaVinci Resolve and Fusion scripting in general and developing Fuses and Shaders in particular._
+_This wiki is about scripting DaVinci Resolve and Fusion in general and about developing Fuses and Shaders in particular._
