@@ -12,7 +12,7 @@ For others there might be workaround, but you should check the impact on the res
 
 ### Porting Vector Types
 
-Replace WebGL's `vec2`, `vec3`, `vec4` types by DCTL's `float2`, `float3, float4`. Note that for r-values you must use the corresponding `to_float`-functions.
+Replace WebGL's `vec2`, `vec3`, `vec4` types by DCTL's `float2`, `float3`, `float4`. Note that for r-values you must use the corresponding `to_float`-functions.
 
 For example ...
 ```C
