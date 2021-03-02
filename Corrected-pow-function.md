@@ -10,3 +10,14 @@ __DEVICE__ float powcf(float x, float y) {
     return ret;
 }
 ```
+
+Alternative method
+
+```
+//-------pow--------
+	__DEVICE__ float lpowf(float a, float b) {
+		float la = _logf(a);
+		float bl = b * la;		
+		return _expf(bl);
+	}
+```
