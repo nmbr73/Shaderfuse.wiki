@@ -1,3 +1,5 @@
+Most shader languages are based on some kind of C and thereby seem to inherit the good old [math.h](https://en.wikipedia.org/wiki/C_mathematical_functions) functions. On the other hand does GLSL define additional functions which don't come with the C standard libraries, or it uses features like overloading, which leads to problems when a function like `sin()` is defined as `sin(float)` as well as for `sin(double)` - in these cases DCTL avoids the ambiguity by providing explicit functions to determine the required variant - in the example a `_sinf()` works for a float parameter and only a float parameter.
+
 
 Function    | Remark
 ------------|------------------------------------------
@@ -6,3 +8,10 @@ Function    | Remark
 [[pow()]]   | Corrected version needed for some shaders
 [[sign()]]  | Implementation needed for Cuda
 [[sin()]]   | Replace with DCTL's `_sinf()`
+
+Functions that do not come with `math.h` and must be implemented separately:
+
+Function      | Description
+--------------|-------------------------------------------
+[[radians()]] | Replace with `_radiansf(float)` workaround
+
