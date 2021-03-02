@@ -2,7 +2,7 @@ This article is mainly based on @J-i-P-i 's excellent WSL post "[Convert a Shade
 
 ### Show Stoppers
 
-Bevor converting a Shadertoy you should have a look if the code contains something yet not possible to convert:
+Before converting a Shadertoy you should have a look if the code contains something yet not possible to convert:
 - dFdx / dFdy
 - texelfetch
 
@@ -10,7 +10,7 @@ For others there might be workaround, but you should check the impact on the res
 - for `textureLod` omittimg the LOD by using `_tex2DVecN` might be sufficient
 - ...
 
-### Porting vector types
+### Porting Vector Types
 
 Replace WebGL's `vec2`, `vec3`, `vec4` types by DCTL's `float2`, `float3, float4`. Note that for r-values you must use the corresponding `to_float`-functions.
 
