@@ -6,6 +6,7 @@
 - [Voronoi Fuse](http://www.bryanray.name/wordpress/voronoi-fuse-developers-diary/) Developer's Diary by Bryan Ray
 - [cake23.de](https://www.cake23.de)
 - [Cross-Compiling Shading Languages](https://lukas-hermanns.info/download/masterthesis_ccsl_lhermanns.pdf), a masterthesis by Likas Hermanns
+- [Shadertoy for absolute beginners](https://www.youtube.com/watch?v=u5HAYVHsasc), an entertaining introduction to the topic
 
 ## WSL
 
