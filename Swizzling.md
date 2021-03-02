@@ -1,6 +1,6 @@
 ## Background
 
-WebGL supports the so called *swizzling*. This is to generate a vektor out of single and reordered elements of another vector.
+WebGL supports the so called *swizzling*. This is to generate a vector out of single and reordered elements of another vector.
 
 ```C
 vec3 a(1.,2.);
