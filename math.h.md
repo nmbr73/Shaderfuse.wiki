@@ -8,6 +8,7 @@ Function    | Remark
 [[pow()]]   | Corrected version needed for some shaders
 [[sign()]]  | Implementation needed for Cuda
 [[sin()]]   | Replace with DCTL's `_sinf()`
+[[mod()]]   | Replacement `mod_f()`
 
 See also [WebGL to DCTL](https://github.com/nmbr73/Shadertoys/wiki/WebGL-to-DCTL#build-in-math-functions) for a differently formatted overview on how to convert which of these functions.
 
