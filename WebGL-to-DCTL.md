@@ -29,12 +29,12 @@ One speciality with those vector types ist, that accessing multiple vector eleme
 
 DCTL provides a lot of substitutes like `_sinf(float)`, `_cosf(float)` for the common math functions `sin(T)`, `cos(T)` to avoid ambiguities in particular with single precision, and double precision floating point types, and overloaded functions.
 
-replace       | with
---------------|------------------
-sin, cos, pow, ... | _sinf, _cosf, _powf...
-max | _fmaxf
-mod | _fmod
-abs           | _fabs
-...           | ...
+replace         | with
+----------------|------------------
+sin, cos, pow   | _sinf, _cosf, _powf
+max             | _fmaxf
+abs, mod        | _fabs, _fmod
+atan            | _atan2f
+clamp, dot, min | _no replacement needed_
 
 See [[math.h]] for further details.
