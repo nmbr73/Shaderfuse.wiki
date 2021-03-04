@@ -33,7 +33,7 @@ replace         | with
 ----------------|------------------
 sin, cos, pow   | _sinf, _cosf, _powf
 max, min        | _fmaxf, _fminf
-abs, mod        | _fabs, _fmod
+abs, mod        | _fabs, **mod_f** (Incompatibility)
 atan            | _atan2f (possibly on `_atan2f (var, 1.0f);` expand)
 clamp, dot, step| _no replacement needed_
 mix             | _mix
