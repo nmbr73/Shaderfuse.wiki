@@ -6,9 +6,8 @@ Function    | Remark
 [[cos()]]   | Replace with DCTL's `_cosf(float)`
 [[fract()]] | Implementation needed for Cuda
 [[pow()]]   | Corrected version needed for some shaders
-[[max()]]   | Replace with `_fmaxf(float,float)`
-[[min()]]   | Why don't we have to replace this, if we replace `max()`?!?
-[[mod()]]   | Replace with `_modf(float,float)` (why `mod_f()` @J-i-P-i ?!?)
+[[max(),min()]] | Replace with `_fmaxf()` `_fmìnf()`
+[[mod()]]   | Replace with `_mod_f()`
 [[sign()]]  | Implementation needed for Cuda
 [[sin()]]   | Replace with DCTL's `_sinf(float)`
 
