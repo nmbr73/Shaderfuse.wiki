@@ -25,7 +25,7 @@ float3 v = to_float3(0.2f,0.4f,1.3f);
 
 One speciality with those vector types ist, that accessing multiple vector elements at ones (e.g. `float2 c=coords.xy`) must be resolved to single element access (the example could be converted to `float2 c = to_float2(coords.x,coords.y)`). See [[swizzling]] for further details and more examples.
 
-### Build-In Math Functions
+### Math Functions for Scalars Types (floats)
 
 DCTL provides a lot of substitutes like `_sinf(float)`, `_cosf(float)` for the common math functions `sin(T)`, `cos(T)` to avoid ambiguities in particular with single precision, and double precision floating point types, and overloaded functions.
 
@@ -39,3 +39,16 @@ clamp, dot, step| _no replacement needed_
 mix             | _mix
 
 See [[math.h]] for further details.
+
+### Math Functions for Vector Types
+
+The built-in math functions we usually need for shader programming only handle the scalar types (i.e. `float` and `double`). For vector types we have to implement these functions ourselves. But as this in most cases means to just perform the function on each of the vector's element, this is pretty easy to do. For example one could define the `floor` function for a `vec2` aka `floar2` as:
+```C
+__DEVICE__ inline floor_float2(float2 v) { return to_float2(_floor(v.x),_fllor(v.y)); }
+``` 
+
+### Floating Point Literals
+
+Add the explicit type qualifier suffix `f` to every floating point literal to avoid its interpretation as a `double` precision value (which is the default if no suffix is present). Don't leave out the optional parts of the _significant_ (though they are optional). That means don't use the shortcuts like `0.` or `.0`, but always write the complete `0.0` (or in our case even more precisely it must be a `0.0f`).
+
+  
