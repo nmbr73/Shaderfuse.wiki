@@ -7,7 +7,7 @@ Function    | Remark
 [[fract()]] | Implementation needed for Cuda
 [[pow()]]   | Corrected version needed for some shaders
 [[max(),min()]] | Replace with `_fmaxf()` `_fmìnf()`
-[[mod()]]   | Replace with `_mod_f()`
+[[mod()]]   | Replace with `mod_f()`
 [[sign()]]  | Implementation needed for Cuda
 [[sin()]]   | Replace with DCTL's `_sinf(float)`
 
