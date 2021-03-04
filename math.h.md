@@ -8,7 +8,7 @@ Function    | Remark
 [[pow()]]   | Corrected version needed for some shaders
 [[max()]]   | Replace with `_fmaxf(float,float)`
 [[min()]]   | Why don't we have to replace this, if we replace `max()`?!?
-[[mod()]]   | Replace with `_modf(float,float)`
+[[mod()]]   | Replace with `_modf(float,float)` (why `mod_f()` @J-i-P-i ?!?)
 [[sign()]]  | Implementation needed for Cuda
 [[sin()]]   | Replace with DCTL's `_sinf(float)`
 
