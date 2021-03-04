@@ -20,5 +20,6 @@ Function      | Description
 --------------|-------------------------------------------
 [[clamp()]]   | Exists (at least `clamp(float,float,float)`
 [[dot()]]     | Exists (at least `dot(float,float)`; we'll have to check for Vector types
-[[radians()]] | Implement as `radians(float)`
+[[radians()]] | Implement as `radians(float)` (missing in Cuda - maybe better radians_f())
+[[distance]]  | missing in Cuda
 
