@@ -31,7 +31,9 @@ DCTL provides a lot of substitutes like `_sinf(float)`, `_cosf(float)` for the c
 
 replace       | with
 --------------|------------------
-sin, cos, ... | _sinf, _cosf, ...
+sin, cos, pow, ... | _sinf, _cosf, _powf...
+max | _fmaxf
+mod | _fmod
 abs           | _fabs
 ...           | ...
 
