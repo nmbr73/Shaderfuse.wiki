@@ -1,5 +1,5 @@
 [[WebGL to DCTL]]<br />
-[[Math Functions|math.h]]<br />
+[[Math Functions|Mathematical Functions]]<br />
 [[User Interface|Extending the Graphical User Interface]]
 
 [[Links]]
