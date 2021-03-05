@@ -1,4 +1,4 @@
-Most shader languages are based on some kind of C and thereby seem to inherit a good bunch of the well known [math.h](https://en.wikipedia.org/wiki/C_mathematical_functions) functions. On the other hand does GLSL define additional functions which don't come with the C standard libraries, or it uses features like overloading, which leads to problems when a function like `sin()` is defined as `sin(float)` as well as for `sin(double)` - in these cases DCTL avoids the ambiguity by providing explicit functions to determine the required variant - in the example a `_sinf()` works for a float parameter and only a float parameter.
+Most shader languages are based on some kind of C and thereby seem to inherit a good bunch of the well known `math.h` functions. On the other hand does GLSL define additional functions which don't come with the C standard libraries, or it uses features like overloading, which leads to problems when a function like `sin()` is defined as `sin(float)` as well as for `sin(double)` - in these cases DCTL avoids the ambiguity by providing explicit functions to determine the required variant - in the example a `_sinf()` works for a float parameter and only a float parameter.
 
 
 Function    | Remark
@@ -22,4 +22,11 @@ Function      | Description
 [[dot()]]     | Exists (at least `dot(float,float)`; we'll have to check for Vector types
 [[radians()]] | Implement as `radians(float)` (missing in Cuda - maybe better radians_f())
 [[distance()]]  | missing in Cuda
+
+### External links
+
+- [C Mathematical Functions](https://en.wikipedia.org/wiki/C_mathematical_functions) on Wikipedia
+- [Common Mathematical Functions](https://en.cppreference.com/w/cpp/numeric/math) on cppreference.co
+- [Cuda Math API](https://docs.nvidia.com/cuda/cuda-math-api/index.html) on docs.nvidia.com
+- [OpenGL Reference](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/indexflat.php) at khronos.org
 
