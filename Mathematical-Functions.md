@@ -6,7 +6,8 @@ Function    | Remark
 [[cos()]]   | Replace with DCTL's `_cosf(float)`
 [[fract()]] | Implementation needed for Cuda
 [[pow()]]   | Corrected version needed for some shaders
-[[max(),min()]] | Replace with `_fmaxf()` `_fmìnf()`
+[[max()]]   | Replace with `_fmaxf()`
+[[min()]]   | Replace with `_fmixf()`
 [[mod()]]   | Replace with `mod_f()`
 [[sign()]]  | Implementation needed for Cuda
 [[sin()]]   | Replace with DCTL's `_sinf(float)`
@@ -16,12 +17,12 @@ See also [WebGL to DCTL](https://github.com/nmbr73/Shadertoys/wiki/WebGL-to-DCTL
 
 Functions that do not come with `math.h` and must be implemented separately - if they don't come with the Graphics API or DCTL already.
 
-Function      | Description
---------------|-------------------------------------------
-[[clamp()]]   | Exists (at least `clamp(float,float,float)`
-[[dot()]]     | Exists (at least `dot(float,float)`; we'll have to check for Vector types
-[[radians()]] | Implement as `radians(float)` (missing in Cuda - maybe better radians_f())
-[[distance()]]  | missing in Cuda
+Function       | Description
+---------------|-------------------------------------------
+[[clamp()]]    | Exists (at least `clamp(float,float,float)`
+[[dot()]]      | Exists (at least `dot(float,float)`; we'll have to check for Vector types
+[[radians()]]  | Implement as `radians(float)` (missing in Cuda - maybe better radians_f())
+[[distance()]] | Implement as `distance_f` and `distance_fx` (missing in Cuda)
 
 ### External links
 
