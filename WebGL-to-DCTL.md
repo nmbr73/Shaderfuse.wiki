@@ -33,7 +33,7 @@ atan            | _atan2f (possibly on `_atan2f (var, 1.0f);` expand)
 clamp, dot, step| _no replacement needed_
 mix             | _mix
 
-See [[math.h]] for further details.
+See [[Mathematical Functions]] for further details.
 
 
 
