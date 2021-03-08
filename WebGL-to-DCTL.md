@@ -67,14 +67,14 @@ In contrast to WebGL, where there is support for the matrix types 2x2, 3x3 and 4
 An attempt to implement the different initializations with overloaded functions and the multiplication by overloading the operator could not be implemented in this way. Firstly, different procedures are necessary for overloading for OpenCL and Cuda, but unfortunately an operator cannot be overloaded in OpenCL, so that the following functions are added uniformly for all frameworks when using mat2.
 
 First the type definition:
-``
+```C
  typedef struct
   {
      float2 r0, r1;
   } mat2;
- ``
+ ```
 Then the two initialization functions:
-``
+```C
  __DEVICE__ inline mat2 make_mat2 (float2 A, float2 B)
   {
      mat2 C;
@@ -90,10 +90,10 @@ Then the two initialization functions:
      E.r1 = to_float2 (C, D);
      return E;
   }
-``
+```
 
 and the multiplication functions:
-``
+```C
   __DEVICE__ inline float2 mat2_multi_2f (mat2 B, float2 A)
   {
      float2 C;
@@ -112,7 +112,5 @@ and the multiplication functions:
   {
     return make_mat2 (to_float2 (A.r0.x * B, A.r0.y * B), to_float2 (A.r1.x * B, A.r1.y * B));
   }
-``
-
-
+```
 
