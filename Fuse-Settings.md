@@ -22,10 +22,25 @@ local dctlfuse_versionNo   = 1
 local dctlfuse_versionDate = "23 Feb 2021"
 
 
-New ...
+## New ...
 
-**FC_SUBMENU** (optional)
+Trying to reorganize the settings to have ...<br />
+... as many values as possible equipped with defaults so that a minimum of information must be given for the dev version<br />
+... the variable names are more consistent
+
+All `FC_` variables are overwritten by the installer. That means they only take effect in development mode.
+
+### FC_CATEGORY (should have)
+
+Advise is to set this to the Fuse's subdirectory name.
+
+This is the 'Add tools...' submenu name and should correspond to the Fuse's subdirectory (BlobShader, AbstractShader, MiscShader, ObjectShader). If not provided, the Fuse appears on the menu's top level (that is directly beneath the FC_SUBMENU menu item).
+
+### FC_SUBMENU (could have)
+
 - FC_SUBMENU == nil   -> Submenu becomes "Shadertoys"
 - FC_SUBMENU == ""    -> Submenu becomes "Fuses"
 - FC_SUBMENU == "<TXT>" -> Submenu becomes "<TXT>"; you may want to set this e.g. to "Fuses\\Shadertoys"
+
+So it defaults to "Sahdertoys" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy/" for development (therefor the default), to have all Fuses copied by the installer beneath "Shadertoys_BETA/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor.
 
