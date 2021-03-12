@@ -30,11 +30,15 @@ Trying to reorganize the settings to have ...<br />
 
 All `FC_` variables are overwritten by the installer. That means they only take effect in development mode.
 
+
+
 ### FC_CATEGORY (should have)
 
 Advise is to set this to the Fuse's subdirectory name.
 
 This is the 'Add tools...' submenu name and should correspond to the Fuse's subdirectory (BlobShader, AbstractShader, MiscShader, ObjectShader). If not provided, the Fuse appears on the menu's top level (that is directly beneath the FC_SUBMENU menu item).
+
+
 
 ### FC_SUBMENU (could have)
 
@@ -45,8 +49,58 @@ This is the 'Add tools...' submenu name and should correspond to the Fuse's subd
 So it defaults to "Sahdertoys" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy/" for development (therefor the default), to have all Fuses copied by the installer beneath "Shadertoys_BETA/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor.
 
 
+
+### FC_DEVELOP (could have)
+
+Advise is to just don't set it. Default is `true`. Set to `true`or `nil` to have the fuse's 'Edit' and 'Reload' buttons shown. 
+
+
+
 ### FC_TILEPIC (don't use)
 
-Advise is to set this to `nil`.
+Advise is to set this to `nil` (or just don't declare it).
+
+
+### Must-Have Variables 
+
+#### shadertoy_name
+
+Name of the shadertoy. Should be the original name if possible.
+
+#### shadertoy_author
+
+The shadertoy author's login name on shadretoy.com.
+
+#### shadertoy_id
+
+ID (end of the URL on Shadertoy.com) of the shadertoy.
+
+#### shadertoy_license
+
+License text according to the license information found in the shadertoy's source code. Set to "" if no such information was provided there (defaults to the shadertoy.com's default, that is CC BY-NC-SA 3.0).
+
+#### dctlfuse_name
+
+Advise is to set this to `shadertoy_name` if and only if the shadertoy name is suitable as a unique fuse identifier (such a fuse name may only contain alphanumeric characters and an underscore and must not start with a digit). Otherwise choose an appropriate fuse name here.
+
+#### dctlfuse_author
+
+Name of the developer who die the original port of this fuse.
+
+### Unsused
+
+The following setting where previously defined, but are currently not used. They are kept in the code, if they had been set, to not lose the information, but they are ignored for the time beeing.
+
+### dctlfuse_shortcut
+
+You can set the shortcut, but for the time being it is just ignored. We may consider to incorporate it in future again.
+
+### dctlfuse_versionDate
+
+You can set the date, but for the time being it is just ignored. We may consider to incorporate it in future again. On the other hand, if it makes sense to mention the date, it could make more sense to just derive it from the commit log.
+
+### FC_SHORTCUT (ignored)
+
+Was meant to be set to `true` to use a shortcut (e.g. DTD for DancyTreeDoodle) if exists (so `dctlfuse_shortcut` has been set); otherwise the shadertoy ID is used.
 
 
