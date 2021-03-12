@@ -44,3 +44,9 @@ This is the 'Add tools...' submenu name and should correspond to the Fuse's subd
 
 So it defaults to "Sahdertoys" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy/" for development (therefor the default), to have all Fuses copied by the installer beneath "Shadertoys_BETA/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor.
 
+
+### FC_TILEPIC (don't use)
+
+Advise is to set this to `nil`.
+
+
