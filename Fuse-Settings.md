@@ -1,5 +1,6 @@
 > This is specific to the Fuses in this repository!
 
+<!--
 - **FC_CATEGORY** is the 'Add tools...' submenu name and must correspond to the Fuse's subdirectory (BlobShader, AbstractShader, MiscShader, ObjectShader). _Set this to the Fuses subdirectory name._
 - **FC_SHORTCUT** true, if a shortcut (e.g. DTD for DancyTreeDoodle) should be used as OpIconString; if such a shortcut does not exist or the FC_SHORTCUT is set to false, the Shadertoy ID is used as OpIconString.
 - **FC_DEVEVELOP** set to 'true' to display reload/edit buttons in inspector; is replaced with 'false' by the installer to hide these buttons for users.
@@ -20,48 +21,19 @@ local dctlfuse_authorurl  = "https://www.youtube.com/channel/UCItO4q_3JgMVV2MFIP
 local dctlfuse_infourl    = "https://github.com/nmbr73/Shadertoys"
 local dctlfuse_versionNo   = 1
 local dctlfuse_versionDate = "23 Feb 2021"
+-->
 
 
-## New ...
-
-Trying to reorganize the settings to have ...<br />
-... as many values as possible equipped with defaults so that a minimum of information must be given for the dev version<br />
-... the variable names are more consistent
+Trying to reorganize the settings to have ...
+- as many values as possible equipped with defaults so that a minimum of information must be given for the dev version<br />
+- the variable names are more consistent
 
 All `FC_` variables are overwritten by the installer. That means they only take effect in development mode.
 
 
 
-### FC_CATEGORY (should have)
 
-Advise is to set this to the Fuse's subdirectory name.
-
-This is the 'Add tools...' submenu name and should correspond to the Fuse's subdirectory (BlobShader, AbstractShader, MiscShader, ObjectShader). If not provided, the Fuse appears on the menu's top level (that is directly beneath the FC_SUBMENU menu item).
-
-
-
-### FC_SUBMENU (could have)
-
-- FC_SUBMENU == nil   -> Submenu becomes "Shadertoys"
-- FC_SUBMENU == ""    -> Submenu becomes "Fuses"
-- FC_SUBMENU == "<TXT>" -> Submenu becomes "<TXT>"; you may want to set this e.g. to "Fuses\\Shadertoys"
-
-So it defaults to "Sahdertoys" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy/" for development (therefor the default), to have all Fuses copied by the installer beneath "Shadertoys_BETA/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor.
-
-
-
-### FC_DEVELOP (could have)
-
-Advise is to just don't set it. Default is `true`. Set to `true`or `nil` to have the fuse's 'Edit' and 'Reload' buttons shown. 
-
-
-
-### FC_TILEPIC (don't use)
-
-Advise is to set this to `nil` (or just don't declare it).
-
-
-### Must-Have Variables 
+### Must-Have Variables
 
 #### shadertoy_name
 
@@ -87,20 +59,55 @@ Advise is to set this to `shadertoy_name` if and only if the shadertoy name is s
 
 Name of the developer who die the original port of this fuse.
 
-### Unsused
+### Unsused Variables
 
 The following setting where previously defined, but are currently not used. They are kept in the code, if they had been set, to not lose the information, but they are ignored for the time beeing.
 
-### dctlfuse_shortcut
+#### dctlfuse_shortcut
 
 You can set the shortcut, but for the time being it is just ignored. We may consider to incorporate it in future again.
 
-### dctlfuse_versionDate
+#### dctlfuse_versionDate
 
 You can set the date, but for the time being it is just ignored. We may consider to incorporate it in future again. On the other hand, if it makes sense to mention the date, it could make more sense to just derive it from the commit log.
 
-### FC_SHORTCUT (ignored)
+
+
+### Installer Variable
+
+Advise to just don't use these variables. They are overwritten by the installer anyways.
+
+
+#### FC_CATEGORY (should have)
+
+Advise is to set this to the Fuse's subdirectory name.
+
+This is the 'Add tools...' submenu name and should correspond to the Fuse's subdirectory (BlobShader, AbstractShader, MiscShader, ObjectShader). If not provided, the Fuse appears on the menu's top level (that is directly beneath the FC_SUBMENU menu item).
+
+
+
+#### FC_SUBMENU (could have)
+
+- FC_SUBMENU == nil   -> Submenu becomes "Shadertoys"
+- FC_SUBMENU == ""    -> Submenu becomes "Fuses"
+- FC_SUBMENU == "<TXT>" -> Submenu becomes "<TXT>"; you may want to set this e.g. to "Fuses\\Shadertoys"
+
+So it defaults to "Sahdertoys" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy/" for development (therefor the default), to have all Fuses copied by the installer beneath "Shadertoys_BETA/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor.
+
+
+
+#### FC_DEVELOP (could have)
+
+Advise is to just don't set it. Default is `true`. Set to `true`or `nil` to have the fuse's 'Edit' and 'Reload' buttons shown.
+
+
+
+#### FC_TILEPIC (don't use)
+
+Advise is to set this to `nil` (or just don't declare it).
+
+
+
+#### FC_SHORTCUT (ignored)
 
 Was meant to be set to `true` to use a shortcut (e.g. DTD for DancyTreeDoodle) if exists (so `dctlfuse_shortcut` has been set); otherwise the shadertoy ID is used.
-
-
