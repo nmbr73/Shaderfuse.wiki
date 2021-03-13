@@ -198,29 +198,3 @@ Show button to open the project page -1 on top, 0 hide, 1 on bottom.
 
 Set `dctlfuse_authorlogo`to `""` if you want to suppress any logo.
 
-#### Example
-
-
-
-```Lua
-
--- local FC_CATEGORY  = dctlfuse_category   -- category path
--- local FC_PREFIX    = "ST"                -- use 'ST_' in the rep; to be replaced by 'BETA_' for user downlaods and by '' if it goes officially into the reactor
--- local FC_SCPREFIX  = "ST"                -- prefix for shortcuts; always use "ST-"
--- local FC_TILEPIC   = nil                 -- set to bmp data for experiments
--- local FC_SUBMENU   = "Shadertoys (dev)"  -- you may want to prepend e.g. "Fuses\\" to not have the Shadertoys on your 'Add tool...' toplevel menu
--- local FC_DEVELOP   = true                -- set to 'true' to display reload/edit buttons in inspector (default is true)
--- local FC_SHORTCUT  = false               -- unused(!) ... was meant use shortcut (e.g. DTD for DancyTreeDoodle) if exists; otherwise the shadertoy ID is used
--- local FC_INFOBTN   = -1                  -- show button to open the project page -1 on top, 0 hide, 1 on bottom
--- local FC_VERSIONNO       = dctlfuse_versionNo
--- local FC_VERSIONDATE     = dctlfuse_versionDate
--- local FC_AUTHORLOGO = ...
-
-
--- FC_PREFIX    Dev:"ST_",              Install: "BETA_",             Release: ""
--- FC_SUBMENU   Dev:"Shadertoys (dev)", Install: "Shadertoys (beta)", Release: "Fuses\\Shadertoys"
--- FC_DEVELOP   Dev:trunk               Install: false                Release: false
--- FC_SCPREFIX  Dev:"ST-",              Install: "ST-",               Release: "ST-"
--- FC_INFOBTN   Dev:-1,                 Install: 1,                   Release: 1
-
-```
