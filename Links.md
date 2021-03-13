@@ -8,6 +8,7 @@
 - [Cross-Compiling Shading Languages](https://lukas-hermanns.info/download/masterthesis_ccsl_lhermanns.pdf), a masterthesis by Likas Hermanns
 - [Shadertoy for absolute beginners](https://www.youtube.com/watch?v=u5HAYVHsasc), an entertaining introduction to the topic
 - [Chris Ridings](https://www.youtube.com/channel/UCATpHEAIqyE2CBpl2Zf847g), the trailblazer, created the fragmentshader.fuse
+- [desmos](https://www.desmos.com/calculator?lang=de), the world's best functional plotter
 
 ## WSL
 
