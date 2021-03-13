@@ -92,7 +92,7 @@ This is the 'Add tools...' submenu name and should correspond to the Fuse's subd
 - FC_SUBMENU == ""    -> Submenu becomes "Fuses"
 - FC_SUBMENU == "<TXT>" -> Submenu becomes "<TXT>"; you may want to set this e.g. to "Fuses\\Shadertoys"
 
-So it defaults to "Sahdertoys" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy/" for development (therefor the default), to have all Fuses copied by the installer beneath "Shadertoys_BETA/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor.
+So it defaults to "Shadertoys" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy/" for development (therefore the default), to have all Fuses copied by the installer beneath "Shadertoys_BETA/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor.
 
 
 
@@ -111,3 +111,30 @@ Advise is to set this to `nil` (or just don't declare it).
 #### FC_SHORTCUT (ignored)
 
 Was meant to be set to `true` to use a shortcut (e.g. DTD for DancyTreeDoodle) if exists (so `dctlfuse_shortcut` has been set); otherwise the shadertoy ID is used.
+
+
+
+#### Example
+
+```
+-- /* FUSE_COFIG::BEGIN
+local FC_CATEGORY  = "AbstractShader"
+local FC_SHORTCUT  = false        -- use shortcut (e.g. DTD for DancyTreeDoodle) if exists; otherwise the shadertoy ID is used
+local FC_DEVEVELOP = true         -- set to 'true' to display reload/edit buttons in inspector
+local FC_INFOBTN   = -1           -- show button to open the project page -1 on top, 0 hide, 1 on bottom
+local FC_PREFIX    = "ST"         -- use 'ST' in the repo; to be replaced by 'BETA' for user downlaods and by "" if it goes officially into the reactor
+local FC_SCPREFIX  = FC_PREFIX    -- prefix for shortcuts
+local FC_SUBMENU   = "Shadertoys" -- you may want to prepend e.g. "Fuses\\" to not have the Shadertoys on your 'Add tool...' toplevel menu
+-- FUSE_COFIG::END */
+
+local shadertoy_name      = "Fbm Warp"
+local shadertoy_author    = "hanker"
+local shadertoy_id        = "ttGyzG"
+local shadertoy_license   = ""
+local dctlfuse_name       = "FbmWarp"
+local dctlfuse_author     = "JiPi"
+local dctlfuse_authorurl  = "https://www.youtube.com/channel/UCItO4q_3JgMVV2MFIPDGQGg"
+local dctlfuse_infourl    = "https://github.com/nmbr73/Shadertoys"
+local dctlfuse_versionNo   = 1
+local dctlfuse_versionDate = "07 Mrz 2021"
+```
