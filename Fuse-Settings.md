@@ -73,7 +73,7 @@ License text according to the license information found in the shadertoy's sourc
 
 #### dctlfuse_name
 
-Advise is to set this to `shadertoy_name` if and only if the shadertoy name is suitable as a unique fuse identifier (such a fuse name may only contain alphanumeric characters and an underscore and must not start with a digit). Otherwise choose an appropriate fuse name here. Should correspont to the fuse's file name.
+Advise is to set this to `shadertoy_name` if and only if the shadertoy name is suitable as a unique fuse identifier (such a fuse name may only contain alphanumeric characters and an underscore, must not start with a digit, and should not be all too long). Otherwise choose an appropriate fuse name here. Should correspont to the fuse's file name.
 
 #### dctlfuse_category (overwritten by FC_CATEGORY)
 
@@ -81,7 +81,7 @@ Set this to the fuse's folder name. It's overwritten, but it's a must-have for t
 
 #### dctlfuse_author
 
-Name of the developer who die the original port of this fuse.
+Name of the developer who did the original port of this fuse.
 
 
 
@@ -106,7 +106,7 @@ The version number for this fuse. But it's maybe better to derive this automatic
 
 #### dctlfuse_versionDate (overwritten by FC_VERSIONDATE)
 
-You can set the date, but for the time being it is just ignored. We may consider to incorporate it in future again. On the other hand, if it makes sense to mention the date, it could make more sense to just derive it from the commit log.
+The date of the last major change on this fuse (corresponding to `dctlfuse_versionNo`). We may consider to incorporate it in future again. On the other hand, if it makes sense to mention the date, it could make more sense to just derive it from the commit log.
 
 #### dctlfuse_infourl
 
