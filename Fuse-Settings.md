@@ -141,7 +141,7 @@ Installed: _based on folder name_<br />
 Released: _based on folder name_<br />
 Published: _based on folder name_
 
-This is the 'Add tools...' submenu name and should correspond to the Fuse's subdirectory (BlobShader, AbstractShader, MiscShader, ObjectShader). If not provided, the Fuse appears on the menu's top level (that is directly beneath the FC_SUBMENU menu item).
+Defaults to `dctlfuse_category`. This is the 'Add tools...' submenu name and should correspond to the Fuse's subdirectory (BlobShader, AbstractShader, MiscShader, ObjectShader). Set to `''` to make the Fuse appear on the menu's top level (that is directly beneath the FC_SUBMENU menu item).
 
 #### FC_SUBMENU
 
@@ -152,7 +152,6 @@ Published: "Fuses\\Shadertoys"
 
 Defaults to "Shadertoys (dev)" and is set by the installer. Idea is to have all the Fuses beneath "Shadertoy (dev)/" for development (therefore the default), to have all Fuses copied by the installer beneath "Shadertoys (beta)/" and to have them finally in "Fuses/Shadertoys/" when they come with the Reactor. It's not allowed to be empty and therefore becomes "Fuses", if you set it to "". You can set it to some string, e.g. "Fuses\\\\Shadertoys", but this has effect only for the dev version.
 
-
 #### FC_DEVELOP
 
 Development: true<br />
@@ -160,7 +159,7 @@ Installed: false<br />
 Released: false<br />
 Published: false
 
-Set to `true`or `nil` to have the fuse's 'Edit' and 'Reload' buttons shown.
+Defaults to `true`. Set to `false` to hide the fuse's 'Edit' and 'Reload' buttons.
 
 #### FC_VERSIONNO (overwrites dctlfuse_versionNo; not implemented yet)
 
@@ -179,22 +178,19 @@ Defaults to `dctlfuse_versionDate`. Intention is to replace this some day with i
 
 Pfft.
 
-#### FC_SHORTCUT (ignored)
+#### FC_INFOBTNPOS
 
-Was meant to be set to `true` to use a shortcut (e.g. DTD for DancyTreeDoodle) if exists (so `dctlfuse_shortcut` has been set); otherwise the shadertoy ID is used.
+Show button to open the project page -1 on top, 0 hide, 1 on bottom of the Control pane, or 2 on a separate Info pane.
 
+#### FC_INFOTXTPOS
 
-#### FC_INFOBTN
+Show fuse info text -1 on top, 0 hide, 1 on bottom of the Control pane, or 2 on a separate Info pane.
 
-Development: -1<br />
-Installed: -1<br />
-Released: -1<br />
-Published: -1
+#### FC_AUTHIMGPOS
 
-Show button to open the project page -1 on top, 0 hide, 1 on bottom.
+Show author logo -1 on top, 0 hide, 1 on bottom of the Control pane, or 2 on a separate Info pane.
 
-
-#### FC_AUTHORLOGO (overtwritten by dctlfuse_authorlogo)
+#### FC_AUTHIMG (overtwritten by dctlfuse_authorlogo)
 
 Set `dctlfuse_authorlogo`to `""` if you want to suppress any logo.
 
