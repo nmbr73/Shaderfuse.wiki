@@ -10,7 +10,16 @@
 - [Chris Ridings](https://www.youtube.com/channel/UCATpHEAIqyE2CBpl2Zf847g), the trailblazer, created the fragmentshader.fuse
 - [desmos](https://www.desmos.com/calculator?lang=de), the world's best functional plotter
 
+## Reference
+
+- [HLSL/ Cg (C for Graphics)](https://developer.nvidia.com/cg-toolkit)
+- [Metal Shading Language Specification](https://developer.apple.com/metal/Metal-Shading-Language-Specification.pdf)
+- [OpenGL ES 3.1 Spec](https://www.khronos.org/registry/OpenGL/specs/es/3.1/es_spec_3.1.pdf)
+
+
 ## WSL
+
+- [VFXPedia](https://www.steakunderwater.com/VFXPedia/96.0.243.189/index4875.html?title=Main_Page)
 
 The We Suck Less forum is a huge source for information and inspiration when it comes to DaVinci Resolve and Fusion. Find here some links for posts dedicated to converting Shaders, programming Fuses, and all the things of interest in this context ...
 
