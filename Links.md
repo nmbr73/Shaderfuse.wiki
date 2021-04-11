@@ -26,3 +26,8 @@ The We Suck Less forum is a huge source for information and inspiration when it 
 - [Convert a Shadertoy WebGL Code to DCTL](https://www.steakunderwater.com/wesuckless/viewtopic.php?f=17&t=4460) by [J-i-P-i](https://github.com/J-i-P-i) is a step by step guide on how to convert an OpenGL ES shadertoy to a DCTL based Fuse
 - [DCTL Book of Shaders](https://www.steakunderwater.com/wesuckless/viewtopic.php?p=32060#p32060) by David Kohen, aka [Shem Namo](https://www.steakunderwater.com/wesuckless/memberlist.php?mode=viewprofile&u=4260), aka [Learn Now FX](https://www.youtube.com/LearnNowFX) ist a thread on writing DCTL shaders
 - [Building GUIs With Fusion's UI Manager](https://www.steakunderwater.com/wesuckless/viewtopic.php?t=1411) by [AndrewHazelden](https://github.com/AndrewHazelden) explains the different controls you can use in you Lua scropts called by DaFusion
+
+Reactor
+- The [Atom Packages Documentation](https://www.steakunderwater.com/wesuckless/viewtopic.php?p=13229#p13229) explains how to define a new installable item that is accessible in the Reactor package manager
+- [Reactor on GitLab](https://gitlab.com/WeSuckLess/Reactor/tree/master) contains all the Rector sources
+
