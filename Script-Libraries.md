@@ -12,6 +12,10 @@
 * [[tohex|Script/Library/bit/tohex]]
 * [[band|Script/Library/bit/band]]
 
+## bmd (aka eyeon)
+* [[direxists|Script/Library/bmd/direxists]]
+* ...
+
 ## os
 * [[execute|Script/Library/os/execute]]
 * [[rename|Script/Library/os/rename]]
