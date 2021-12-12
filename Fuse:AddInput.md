@@ -1,4 +1,4 @@
-The `AddInput` function is used in the [Create](Fuse:Create) callback to add inputs (controls) to the Fuse. An input can be one of several control types that are shown in the tools inspector pane, or an image type input which appears on the Fuses node.
+The `AddInput()` function is used in the [[Create()|Fuse:Create()]] callback to add inputs (controls) to the Fuse. An input can be one of several control types that are shown in the tools inspector pane, or an image type input which appears on the Fuses node.
 
 ```lua
 self::AddInput(label, identifier, attributes)
@@ -9,7 +9,9 @@ with
 * identifier a string used for scripting, i.e. when saving the controls value to a lua file
 * attributes a table the attributes determining the controls type and properties
 
-# Common Attributes
+# Attributes
+
+## Common Attributes
 
 * `LINKID_DataType` as string that specifies the data type of the control. Set this according to the INPID_InputControl used; e.g., Number for a SliderControl, or Text for a FileControl. Use Image to specify an image input channel for the tool.
   * `FuID`
@@ -22,7 +24,7 @@ with
 * LINK_Main
 
 
-# Input and Preview Controls
+## Input Control Types 
 
 When calling `AddInput()` use one of the following for `INPID_InputControl`:
 
@@ -42,6 +44,8 @@ When calling `AddInput()` use one of the following for `INPID_InputControl`:
 * ScrewControl
 * SliderControl
 * TextEditControl
+
+## Preview Control Types
 
 Values for `INPID_PreviewControl` are:
 
