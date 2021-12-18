@@ -5,11 +5,31 @@ self::AddInput(label, identifier, attributes)
 ```
 
 with 
-* label a string that is typically shown on the left  (e.g. for sliders) or within (e.g. for buttons) of the control.
-* identifier a string used for scripting, i.e. when saving the controls value to a lua file
-* attributes a table the attributes determining the controls type and properties
+* label: a string that is typically shown on the left  (e.g. for sliders) or within (e.g. for buttons) of the control.
+* identifier: a string used for scripting, i.e. when saving the controls value to a lua file
+* attributes: a table with attributes determining the controls type and properties
 
 # Attributes
+
+## Mandatory Attribute
+
+* `INPID_InputControl` ist a string specifying the type of control to add and must be one of the following:
+  * ButtonControl
+  * CheckboxControl
+  * ColorControl
+  * ComboControl
+  * ComboIDControl
+  * FileControl
+  * FontFileControl
+  * GradientControl
+  * LabelControl
+  * MultiButtonControl
+  * MultiButtonIDControl
+  * OffsetControl
+  * RangeControl
+  * ScrewControl
+  * SliderControl
+  * TextEditControl
 
 ## Common Attributes
 
@@ -30,22 +50,7 @@ with
 
 When calling `AddInput()` use one of the following for `INPID_InputControl`:
 
-* ButtonControl
-* CheckboxControl
-* ColorControl
-* ComboControl
-* ComboIDControl
-* FileControl
-* FontFileControl
-* GradientControl
-* LabelControl
-* MultiButtonControl
-* MultiButtonIDControl
-* OffsetControl
-* RangeControl
-* ScrewControl
-* SliderControl
-* TextEditControl
+
 
 ### ComboControl
 
