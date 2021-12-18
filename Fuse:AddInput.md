@@ -23,6 +23,8 @@ with
   * `Text`
 * LINK_Main
 
+* `ICD_Width`(float): The width of the control; e.g. a 0.5 makes the control half of its normal size.
+
 
 ## Input Control Types 
 
@@ -58,16 +60,16 @@ Creates a drop down menu. Selected entry is represented by a number (starting wi
 
 ```lua
 InCombo = self:AddInput("Select one", "MySelectOneCombo", {
-  LINKID_DataType = "Number",
   INPID_InputControl = "ComboControl",
-  INP_Default = 2, -- third item
-  INP_Integer = true,
-  { CCS_AddString = "ONE", },
-  { CCS_AddString = "2", },
-  { CCS_AddString = "III", },
-  { CCS_AddString = "four", },
-  { CCS_AddString = "V", },
-  CC_LabelPosition = "Vertical",
+  LINKID_DataType = "Number", 
+  INP_Integer = true, -- 0..4 for the selected item
+  INP_Default = 2, -- third item preselected
+  { CCS_AddString = "ONE" },
+  { CCS_AddString = "2" },
+  { CCS_AddString = "III" },
+  { CCS_AddString = "four" },
+  { CCS_AddString = "V" },
+  CC_LabelPosition = "Vertical", -- put the label on top of the control
   })
 ```
 
