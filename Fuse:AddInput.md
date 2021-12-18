@@ -45,6 +45,33 @@ When calling `AddInput()` use one of the following for `INPID_InputControl`:
 * SliderControl
 * TextEditControl
 
+### ComboControl
+
+Creates a drop down menu. Selected entry is represented by a number (starting with 0 for the first entry).
+
+#### Attributes
+
+* `CC_LabelPosition` ("Vertical"|"Horizontal"): Position of the label for this control (default is "Horizontal"). 
+* `CCS_AddString`
+
+#### Example
+
+```lua
+InCombo = self:AddInput("Select one", "MySelectOneCombo", {
+  LINKID_DataType = "Number",
+  INPID_InputControl = "ComboControl",
+  INP_Default = 2, -- third item
+  INP_Integer = true,
+  { CCS_AddString = "ONE", },
+  { CCS_AddString = "2", },
+  { CCS_AddString = "III", },
+  { CCS_AddString = "four", },
+  { CCS_AddString = "V", },
+  CC_LabelPosition = "Vertical",
+  })
+```
+
+
 ## Preview Control Types
 
 Values for `INPID_PreviewControl` are:
@@ -55,3 +82,4 @@ Values for `INPID_PreviewControl` are:
 * RectangleControl
 * PointControl
 * TransformControl
+
