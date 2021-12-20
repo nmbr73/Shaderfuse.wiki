@@ -114,3 +114,8 @@ and the multiplication functions:
   }
 ```
 
+### Shader Parameters
+
+#### iResolution
+
+Is a `vec3` with the width and height (in pixels) and the pixel aspect ration (usually 1.0) of the viewport.
